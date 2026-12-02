@@ -1,17 +1,43 @@
 # Tableau Projects
 
-This section contains data visualization and business intelligence projects developed using Tableau.
+This section showcases interactive dashboards developed using Tableau Desktop.
 
-The dashboards focus on exploring datasets, identifying trends, analyzing key metrics, and presenting insights through interactive visualizations.
+The projects demonstrate data visualization, exploratory analysis, KPI monitoring, and the ability to transform raw datasets into meaningful business insights.
 
-## Projects
+## 1. Global Superstore Dashboard
 
-Tableau dashboards and their descriptions will be added here.
+**Category:** Sales Analytics & Business Intelligence
 
-## Tools & Technologies
+An interactive dashboard built using the Global Superstore dataset to explore sales performance and business trends.
 
-- Tableau Desktop
-- Tableau Public
-- Data Visualization
-- Data Analysis
-- Dashboard Design
+**Key Focus Areas:**
+- Sales and Profit Analysis
+- Regional Performance
+- Product Category Analysis
+- Customer and Order Insights
+- Business KPI Monitoring
+
+**Tools:** Tableau Desktop, Data Visualization, Data Analysis
+
+[View Dashboard on Tableau Public](https://public.tableau.com/app/profile/vahid.muradli/vizzes)
+
+## 2. IBM HR Analytics Dashboard | Tableau & Data Science
+
+**Category:** Human Resources Analytics
+
+An analytical dashboard based on IBM HR Analytics data, focusing on employee-related metrics and workforce patterns.
+
+**Key Focus Areas:**
+- Employee Attrition Analysis
+- Workforce Demographics
+- Job Satisfaction Analysis
+- Department and Job Role Analysis
+- Employee Performance Indicators
+
+**Tools:** Tableau Desktop, Data Visualization, Data Analysis
+
+[View Dashboard on Tableau Public](https://public.tableau.com/app/profile/vahid.muradli/vizzes)
+
+---
+
+*More Tableau projects and dashboard details will be added over time.*
