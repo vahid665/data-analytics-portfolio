@@ -51,6 +51,7 @@ An end-to-end project exploring passenger survival patterns and developing machi
 [View Project Repository](./Titanic-Survival-Analysis/)
 
 ### 2. Global SuperStore Dashboard
+[![Global SuperStore Dashboard](./Tableau-Projects/Global-SuperStore-Dashboard.png)](https://public.tableau.com/app/profile/vahid.muradli/viz/GlobalSuperStoreDashboard_17757420656850/Dashboard1)
 
 **Category:** Sales Analytics & Business Intelligence
 
@@ -65,7 +66,7 @@ An interactive Tableau dashboard for exploring sales data and business performan
 [View Interactive Dashboard](https://public.tableau.com/app/profile/vahid.muradli/viz/GlobalSuperStoreDashboard_17757420656850/Dashboard1) | [View Project Details](./Tableau-Projects/)
 
 ### 3. IBM HR Analytics Dashboard | Tableau & Data Science
-
+[![IBM HR Analytics Dashboard](./Tableau-Projects/IBM-HR-Analytics-Dashboard.png)](https://public.tableau.com/app/profile/vahid.muradli/viz/IBMHRAnalyticsDashboardTableauDataScience/IBM_HR)
 **Category:** HR Analytics
 
 A Tableau dashboard focused on workforce analytics and exploring employee-related patterns.
