@@ -79,3 +79,31 @@ A Tableau dashboard focused on workforce analytics and exploring employee-relate
 - HR Data Visualization
 
 [View Interactive Dashboard](https://public.tableau.com/app/profile/vahid.muradli/viz/IBMHRAnalyticsDashboardTableauDataScience/IBM_HR) | [View Project Details](./Tableau-Projects/)
+## Education
+
+**MSc in Mathematical Methods of Optimal Management in Economics**  
+Azerbaijan State University of Economics (UNEC) | 2026 – Present
+
+**BSc in Information Technology**  
+Baku Engineering University | 2022 – 2026  
+GPA: 90/100
+
+## Certifications
+
+- Google Data Analytics Professional Certificate — Coursera
+- IBM Data Science Professional Certificate — IBM
+- IBM Data Analysis with Python — IBM
+- IBM Machine Learning with Python — IBM
+- IBM Databases and SQL for Data Science — IBM
+- IBM Data Science Orientation — IBM
+- AZCON Digital Bridge
+- UBOC Summer Internship — Digitalization and IT
+
+## Contact
+
+I am open to opportunities in Data Analytics, Business Intelligence, and Data-related roles.
+
+- **Email:** [vahidmuradli8@gmail.com](mailto:vahidmuradli8@gmail.com)
+- **LinkedIn:** [Vahid Muradli](https://www.linkedin.com/in/vahid-muradl%C4%B1-8185ab314)
+- **GitHub:** [github.com/vahid665](https://github.com/vahid665)
+- **Tableau Public:** [Vahid Muradli](https://public.tableau.com/app/profile/vahid.muradli)
