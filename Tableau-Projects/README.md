@@ -1,43 +1,46 @@
 # Tableau Projects
 
-This section showcases interactive dashboards developed using Tableau Desktop.
+This folder contains interactive data visualization and business intelligence projects developed using Tableau.
 
-The projects demonstrate data visualization, exploratory analysis, KPI monitoring, and the ability to transform raw datasets into meaningful business insights.
+## 1. Global SuperStore Dashboard
 
-## 1. Global Superstore Dashboard
+**Category:** Sales Analytics & Business Intelligence  
+**Tool:** Tableau Public
 
-**Category:** Sales Analytics & Business Intelligence
+An interactive dashboard focused on analyzing sales performance and business metrics using the Global SuperStore dataset.
 
-An interactive dashboard built using the Global Superstore dataset to explore sales performance and business trends.
+**Project focus:**
+- Sales and profit analysis
+- Regional and geographical performance
+- Product category analysis
+- Customer and order insights
+- Business performance indicators
 
-**Key Focus Areas:**
-- Sales and Profit Analysis
-- Regional Performance
-- Product Category Analysis
-- Customer and Order Insights
-- Business KPI Monitoring
-
-**Tools:** Tableau Desktop, Data Visualization, Data Analysis
-
-[View Dashboard on Tableau Public](https://public.tableau.com/app/profile/vahid.muradli/vizzes)
+🔗 **[View Interactive Dashboard](https://public.tableau.com/app/profile/vahid.muradli/viz/GlobalSuperStoreDashboard_17757420656850/Dashboard1)**
 
 ## 2. IBM HR Analytics Dashboard | Tableau & Data Science
 
-**Category:** Human Resources Analytics
+**Category:** HR Analytics  
+**Tool:** Tableau Public
 
-An analytical dashboard based on IBM HR Analytics data, focusing on employee-related metrics and workforce patterns.
+An HR analytics dashboard designed to explore workforce data and identify patterns related to employee demographics, satisfaction, and attrition.
 
-**Key Focus Areas:**
-- Employee Attrition Analysis
-- Workforce Demographics
-- Job Satisfaction Analysis
-- Department and Job Role Analysis
-- Employee Performance Indicators
+**Project focus:**
+- Employee attrition analysis
+- Workforce demographics
+- Job satisfaction analysis
+- Department and job role insights
+- Employee-related performance indicators
 
-**Tools:** Tableau Desktop, Data Visualization, Data Analysis
-
-[View Dashboard on Tableau Public](https://public.tableau.com/app/profile/vahid.muradli/vizzes)
+🔗 **[View Interactive Dashboard](https://public.tableau.com/app/profile/vahid.muradli/viz/IBMHRAnalyticsDashboardTableauDataScience/IBM_HR)**
 
 ---
 
-*More Tableau projects and dashboard details will be added over time.*
+## Tools & Skills
+
+- Tableau Desktop
+- Data Visualization
+- Exploratory Data Analysis
+- Business Intelligence
+- Dashboard Design
+- KPI Analysis
