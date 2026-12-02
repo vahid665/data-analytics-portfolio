@@ -48,18 +48,33 @@ An end-to-end project exploring passenger survival patterns and developing machi
 - F1-Score: 78.79%
 - ROC-AUC: 87.01%
 
-[View Project](./Titanic-Survival-Analysis/)
+[View Project Repository](./Titanic-Survival-Analysis/)
 
-## Education
+### 2. Global SuperStore Dashboard
 
-- **BSc in Information Technology** – Baku Engineering University
-- **MSc in Mathematical Methods of Optimal Management in Economics** – UNEC
+**Category:** Sales Analytics & Business Intelligence
 
-## Contact
+An interactive Tableau dashboard for exploring sales data and business performance.
 
-- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/vahid-muradl%C4%B1-8185ab314)
-- **GitHub:** [vahid665](https://github.com/vahid665)
+**Key topics:**
+- Sales and Profit Analysis
+- Regional Performance
+- Product Category Analysis
+- Business Intelligence and Data Visualization
 
----
+[View Interactive Dashboard](https://public.tableau.com/app/profile/vahid.muradli/viz/GlobalSuperStoreDashboard_17757420656850/Dashboard1) | [View Project Details](./Tableau-Projects/)
 
-*This portfolio is continuously updated as I develop and publish new projects.*
+### 3. IBM HR Analytics Dashboard | Tableau & Data Science
+
+**Category:** HR Analytics
+
+A Tableau dashboard focused on workforce analytics and exploring employee-related patterns.
+
+**Key topics:**
+- Employee Attrition Analysis
+- Workforce Demographics
+- Job Satisfaction
+- Department and Job Role Analysis
+- HR Data Visualization
+
+[View Interactive Dashboard](https://public.tableau.com/app/profile/vahid.muradli/viz/IBMHRAnalyticsDashboardTableauDataScience/IBM_HR) | [View Project Details](./Tableau-Projects/)
