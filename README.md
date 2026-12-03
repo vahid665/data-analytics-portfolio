@@ -82,7 +82,7 @@ A Tableau dashboard focused on workforce analytics and exploring employee-relate
 
 ### 4. Global Superstore – SQL Business Analysis & Customer Segmentation
 
-Oracle SQL ilə 51,290 tranzaksiya sətri əsasında biznes analizi. Layihədə data quality yoxlamaları, satış və gəlirlilik analizi, qaytarılma göstəriciləri, regional performans, müştəri analizi, Pareto analizi və RFM customer segmentation həyata keçirilib.
+Business analysis of 51,290 transaction records using Oracle SQL. The project covers data quality assessment, sales and profitability analysis, return analysis, regional performance, customer analysis, Pareto analysis, and RFM-based customer segmentation.
 
 **Tools:** Oracle SQL, SQL Developer
 
