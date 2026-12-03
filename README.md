@@ -79,6 +79,14 @@ A Tableau dashboard focused on workforce analytics and exploring employee-relate
 - HR Data Visualization
 
 [View Interactive Dashboard](https://public.tableau.com/app/profile/vahid.muradli/viz/IBMHRAnalyticsDashboardTableauDataScience/IBM_HR) | [View Project Details](./Tableau-Projects/)
+
+### 4. Global Superstore – SQL Business Analysis & Customer Segmentation
+
+Oracle SQL ilə 51,290 tranzaksiya sətri əsasında biznes analizi. Layihədə data quality yoxlamaları, satış və gəlirlilik analizi, qaytarılma göstəriciləri, regional performans, müştəri analizi, Pareto analizi və RFM customer segmentation həyata keçirilib.
+
+**Tools:** Oracle SQL, SQL Developer
+
+[View SQL Project](./Global-Superstore-SQL/)
 ## Education
 
 **MSc in Mathematical Methods of Optimal Management in Economics**  
